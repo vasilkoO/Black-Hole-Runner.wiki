@@ -1,1 +1,1 @@
-Welcome to the Endure-The-Last-Field wiki!
+Welcome to the Black Hole Runner wiki!
